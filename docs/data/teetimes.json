@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:33:03+11:00",
+  "generated_at": "2026-12-29T08:13:42+11:00",
   "lookahead_days": 7,
   "courses": [
     {
@@ -10,7 +10,7 @@
       "holes": 9,
       "notes": "Weekend public play is 9 holes only. Twilight pricing kicks in around 4pm.",
       "host": "woollahra.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -43,7 +43,7 @@
       "holes": 18,
       "notes": "Requires MiClub login to book \u2014 scraper may not access public times without account. Currently reduced to ~10 holes due to council redevelopment works.",
       "host": "moorepark.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -65,7 +65,7 @@
       "holes": 18,
       "notes": "Concord. Saturday availability unconfirmed. Run discover.py to find feeGroupId.",
       "host": "masseypark.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -76,7 +76,7 @@
       "holes": 18,
       "notes": "18 holes open Saturday, 9 holes not available Saturday.",
       "host": "bexley.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -87,7 +87,7 @@
       "holes": 18,
       "notes": "Saturday open including mornings. $48 weekend rate.",
       "host": "beverleypark.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -98,7 +98,7 @@
       "holes": 18,
       "notes": "Short, hilly course \u2014 par 64.",
       "host": "northbridge.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -120,7 +120,7 @@
       "holes": 18,
       "notes": "Saturday open AFTER NOON only. Par 65, tight tree-lined valley course. Run discover.py to find feeGroupId.",
       "host": "kareela.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -142,7 +142,7 @@
       "holes": 18,
       "notes": "Semi-private. Saturday availability unconfirmed \u2014 scraper will determine.",
       "host": "northryde.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -153,7 +153,7 @@
       "holes": 18,
       "notes": "",
       "host": "longreef.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -164,7 +164,7 @@
       "holes": 18,
       "notes": "Semi-private, Allambie Heights. Rated 4.5. Run discover.py to find feeGroupId.",
       "host": "wakehurst.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -175,7 +175,7 @@
       "holes": 18,
       "notes": "Moorebank.",
       "host": "brightonlakes.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -186,7 +186,7 @@
       "holes": 18,
       "notes": "Rated 4.5 on Fairway Finders. Run discover.py to find feeGroupId.",
       "host": "monavale.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -197,7 +197,7 @@
       "holes": 18,
       "notes": "Saturday 18 holes NOT available (member comp). Run discover.py to find feeGroupId.",
       "host": "campbelltown.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     },
     {
@@ -208,7 +208,7 @@
       "holes": 18,
       "notes": "Greg Norman design. Saturday social play AFTERNOON only. $70 weekend. Run discover.py to find feeGroupId.",
       "host": "stonecutters.miclub.com.au",
-      "error": "all 7 day(s) failed to scrape",
+      "error": null,
       "slots": []
     }
   ]
